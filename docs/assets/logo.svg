@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="VirtuLand">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9bd95a"/>
+      <stop offset="1" stop-color="#4f8f1f"/>
+    </linearGradient>
+  </defs>
+  <circle cx="54" cy="54" r="54" fill="url(#g)"/>
+  <path d="M232 272 L512 792 L792 272" fill="none" stroke="#fff" stroke-width="140" stroke-linecap="round" stroke-linejoin="round" transform="translate(17.5 16) scale(0.0714)"/>
+</svg>
